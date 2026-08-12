@@ -6,4 +6,4 @@ Projects include basic interfacing and creative LED pattern control
 using tilt and shake gestures.
 
 ## 🎥 YouTube
-Watch the full video here: [Updated Soon]
+Watch the full video here: [https://youtu.be/xK8V4MLYSb0?si=Iy4N0mGhAZIJ3waN]
